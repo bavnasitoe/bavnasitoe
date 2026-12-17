@@ -4,7 +4,7 @@
 
 Me chamo Bávna Sitoe, tenho 23 anos e actualmente sou estudante finalista de Licenciatura em Desenvolvimento de Software na Universidade São tomás de Moçambique, com interesse especial no desenvolvimento web.
 
-Actualmente, estou a aprofundar os meus conhecimentos em tecnologias frontend e backend, e escolhi a Stack MERN (MongoDB, Express.js, React e Node.js) como principal direcção de aprendizagem e desenvolvimento. O meu objectivo é tornar-me Desenvolvedora Full Stack, com capacidade para conceber e desenvolver aplicações web de actuando tanto no frontend como no backend.
+Actualmente, estou a aprofundar os meus conhecimentos em tecnologias frontend e backend, e escolhi a Stack MERN (MongoDB, Express.js, React e Node.js) como principal direcção de aprendizagem e desenvolvimento. O meu objectivo é tornar-me Desenvolvedora Full Stack, com capacidade para conceber e desenvolver aplicações web actuando tanto no frontend como no backend.
 
 Interesso-me particularmente pelo desenvolvimento de websites que reflictam a identidade, a personalidade e os valores de quem representam. Acredito que cada projecto deve ter uma identidade própria, traduzindo a essência e a imagem que a entidade pretende transmitir ao seu público, e não apenas recorrer a soluções padronizadas. Valorizo, por isso, a criação de experiências digitais que conciliem criatividade, funcionalidade e propósito, respeitando a singularidade de cada entidade.
 
